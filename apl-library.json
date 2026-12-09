@@ -1,20 +1,20 @@
 {
-  "name": "simpervisor",
-  "package": "simpervisor",
-  "version": "1.0.0",
-  "title": "مكتبة simpervisor — مكتبة simpervisor للغة APL للغة APL",
-  "description": "مكتبة simpervisor للغة APL. كلمات عربية للغة APL تلف حزمة simpervisor.",
-  "entry": "simpervisor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simpervisor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simpervisor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simpervisor"
+ "name": "simpervisor",
+ "package": "simpervisor",
+ "version": "1.0.0",
+ "title": "مكتبة simpervisor للغة APL",
+ "description": "مكتبة simpervisor للغة APL. كلمات عربية للغة APL تلف حزمة simpervisor.",
+ "entry": "simpervisor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simpervisor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simpervisor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simpervisor"
 }
