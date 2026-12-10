@@ -3,7 +3,7 @@
  "package": "simpervisor",
  "version": "1.0.0",
  "title": "مكتبة simpervisor للغة APL",
- "description": "مكتبة simpervisor للغة APL. كلمات عربية للغة APL تلف حزمة simpervisor.",
+ "description": "إشراف على العمليات غير المتزامنة بأسماء عربية: التشغيل والإنهاء.",
  "entry": "simpervisor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
